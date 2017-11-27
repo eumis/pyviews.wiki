@@ -1,1 +1,5 @@
-Topics about package architecture and application flow.
+# pyviews application flow
+
+## Diagram
+
+<img src="./flow.svg" alt='pyviews flow' />
