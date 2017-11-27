@@ -2,4 +2,4 @@
 
 ## Diagram
 
-<img src="./flow.svg" alt='pyviews flow' />
+<img src="flow.svg" alt='pyviews flow' />
