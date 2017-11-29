@@ -1,10 +1,10 @@
 # Example
 
-This page contains small application development to introduce main features of pyviews
+This page contains small application development process to introduce main features of pyviews
 
 ## Using xml view
 
-For instance we need to create tkinter application with only one button. Clicking on it we will get message box.  
+For instance we need to create tkinter application with only one button. Clicking on it we will get message box.
 We should create file app.py with following code.
 
 ```python
@@ -24,7 +24,7 @@ if __name__ == '__main__':
     run()
 ```
 
-To create the same applictaion using pyviews we need create one more file in folder.  
+To create the same applictaion using pyviews we need create one more file in folder.
 app.xml
 
 ```xml
@@ -64,8 +64,8 @@ if __name__ == '__main__':
 
 ## Binding
 
-Now button will show us popup with title and message entered to entries(textboxes).  
-We have to create view model.  
+Now button will show us popup with title and message entered to entries(textboxes).
+We have to create view model.
 viewmodel.py
 
 ```python
@@ -96,7 +96,7 @@ Updating app.xml
 
         <Label geometry='{Grid(row=1, column=0)}'>Message</Label>
         <Entry geometry='{Grid(row=1, column=1)}'>{{vm.message}}</Entry>
-        
+
         <Button geometry='{Grid(row=2, column=0, columnspan=2)}'
                 bind:Button-1='once:{lambda e: showinfo(vm.title, vm.message)}'>
                 {'show "' + vm.message + '"'}
@@ -104,4 +104,4 @@ Updating app.xml
 </w:Root>
 ```
 
-Here we added two entries and binded them to MessageViewModel properties. Also we added "once:" prefix to button callback expression. MessageViewModel is ObservableEntity and it's used in callback expression so this callback will be binded to click on every title and message properties change. To avoid this we added "once:" prefix to expression and callback will be binded only on button widget creation.
+Here we added two entries and binded them to MessageViewModel properties.
