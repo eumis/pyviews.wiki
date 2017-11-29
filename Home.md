@@ -6,6 +6,8 @@ pyviews package is created to simplify desktop application development. Now it h
 
 ## Wiki pages
 
-[Getting started](https://github.com/eumis/pyviews/wiki/Getting-started) - small example of using pyviews package.
+[Getting started](Getting-started) - small example of using pyviews package.
 
-[How it works](https://github.com/eumis/pyviews/wiki/How-it-works) - pyviews concepts
+[How it works](How-it-works) - pyviews application flow.
+
+[Reference](Reference) - concepts description
