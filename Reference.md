@@ -30,3 +30,7 @@ Dependencies used in pyviews:
 - twoways - method to apply "twoways" binding type
 - views_folder - relative way to folder with views
 - view_ext - extension of view file
+
+## <a name='views'/> Views
+
+View is plain xml file. Every tag represents tkinter widget or incapsulates some logic. 

@@ -6,7 +6,7 @@
 
 ## Setup IoC dependencies
 
-To make pyviews customization and extensibility easy some functionality is registered as [ioc dependencies](Reference)
+To make pyviews customization and extensibility easy some functionality is registered as [ioc dependencies](Reference#ioc)
 
 ## Xml file
 
