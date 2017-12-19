@@ -24,7 +24,7 @@ if __name__ == '__main__':
     run()
 ```
 
-To create the same applictaion using pyviews we need create one more file in folder.
+To create the same applictaion using pyviews we need create one more file in folder 'views'.  
 app.xml
 
 ```xml
@@ -56,7 +56,8 @@ def run():
     launch('app')
 
 def get_views_path():
-    return path.dirname(path.realpath(__file__))
+    root = path.dirname(path.realpath(__file__))
+    return path.join(root, 'views')
 
 if __name__ == '__main__':
     run()
@@ -92,10 +93,14 @@ Updating app.xml
         view_model='{MessageViewModel()}'>
 
         <Label geometry='{Grid(row=0, column=0)}'>Title</Label>
-        <Entry geometry='{Grid(row=0, column=1)}'>{{vm.title}}</Entry>
+        <Entry geometry='{Grid(row=0, column=1)}'>
+            {{vm.title}}
+        </Entry>
 
         <Label geometry='{Grid(row=1, column=0)}'>Message</Label>
-        <Entry geometry='{Grid(row=1, column=1)}'>{{vm.message}}</Entry>
+        <Entry geometry='{Grid(row=1, column=1)}'>
+            {{vm.message}}
+        </Entry>
 
         <Button geometry='{Grid(row=2, column=0, columnspan=2)}'
                 bind:Button-1='once:{lambda e: showinfo(vm.title, vm.message)}'>
