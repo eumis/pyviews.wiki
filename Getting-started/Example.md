@@ -79,7 +79,7 @@ class MessageViewModel(ObservableEntity):
         self.message = 'message'
 ```
 
-Updating app.xml
+Adding entries to app.xml and bind them to view model.
 ```xml
 <?xml version="1.0"?>
 <w:Root xmlns='tkinter'
@@ -109,4 +109,6 @@ Updating app.xml
 </w:Root>
 ```
 
-Here we added two entries and binded them to MessageViewModel properties.
+## Guide
+
+Click [here](Views) to know more about views.

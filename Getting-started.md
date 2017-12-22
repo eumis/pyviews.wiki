@@ -1,4 +1,7 @@
-# Introduction to pyviews
+# Learn how to use pyviews
 
-[Expample application](Example) - example of small application using pyviews.
+[Views](Views)
 
+[Application workflow](Workflow)
+
+[Example of small application using pyviews](Example)
