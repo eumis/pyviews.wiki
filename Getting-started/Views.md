@@ -262,6 +262,40 @@ For example `Entry` tkinter widget is wraped to `pyviews.tk.Entry` node and tkin
 </Frame>
 ```
 
+## Geometry
+
+There are three geometry managers in tkinter:
+- Place
+- Pack
+- Grid
+
+To use one of managers set `geometry` property with instance of appropriate class.
+
+```xml
+<Frame xmlns='tkinter'
+       import:Place='pyviews.tk.geometry.PlaceGeometry'
+       import:Pack='pyviews.tk.geometry.PackGeometry'
+       import:Grid='pyviews.tk.geometry.GridGeometry'
+       geometry='once:{Pack(fill="x", side="left")}'>
+
+    <Label geometry='once:{Grid(row=0, column=0)}' />
+
+    <Button geometry='once:{Place(relx=0.1, rely=0.1, height=30)}' />
+</Frame>
+```
+
+### Grid manager
+
+To call `grid_rowconfigure` and `grid_columnconfigure` use `pyviews.tk.Row` and `pyviews.tk.Column` widget nodes.
+
+```xml
+<Frame xmlns='tkinter'
+       xmlns:w='pyviews.tk'>
+    <w:Row index='{0}' weight='{1}'/>
+    <w:Column index='{0}' weight='{1}'/>
+</Frame>
+```
+
 ## Workflow
 
 Next learn more about [application workflow](Workflow)
