@@ -1,7 +1,9 @@
 # Learn how to use pyviews
 
-[Views](Views)
+- [Views](Views)
 
-[Application workflow](Workflow)
+  Markup, binding and etc.
 
-[Example of small application using pyviews](Example)
+- [Workflow](Workflow)
+
+  Application flow, entry point, IoC.
