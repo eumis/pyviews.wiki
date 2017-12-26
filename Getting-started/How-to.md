@@ -2,9 +2,7 @@
 
 - [Create custom Widget or WidgetNode](#custom_node)
 
-Here are examples how to substitute, add and etc pyviews functionality
-
-## <a name='custom_node' />Create custom Widget or WidgetNode
+## <a name='custom_node'></a>Create custom Widget or WidgetNode
 
 ### Custom Widget
 

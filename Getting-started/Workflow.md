@@ -83,6 +83,6 @@ def parsing_step(node):
 
 `mainloop` method is called for root.
 
-## How to
+## Reference
 
-Next topic is [How to](How-to)
+[Reference](Reference) contains useful info about api, widgets, etc.customi
