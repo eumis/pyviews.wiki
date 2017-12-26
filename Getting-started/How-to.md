@@ -1,8 +1,8 @@
 # Topics
 
-- [Create custom Widget or WidgetNode](#custom_node)
+- [Create custom Widget or WidgetNode](#create-custom-widget-or-widgetNode)
 
-## <a name='custom_node'></a>Create custom Widget or WidgetNode
+## Create custom Widget or WidgetNode
 
 ### Custom Widget
 
