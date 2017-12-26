@@ -59,10 +59,26 @@ def some_dep():
 register_value('some_dep', some_dep)
 
 # two_module.py
-
 from pyviews.core.ioc import inject
 
-inject('some_dep')
+@inject('some_dep')
 def some_func(*args, some_dep=None):
     pass
 ```
+
+## Parsing
+
+Xml view is translated to tree of `pyviews.core.xml.XmlNode` instances.
+XmlNodes are parsed one by one with perorder tree traversal.
+XmlNode parsing consists from parsing steps, that are setup as dependency.
+Parsing step is function of type:
+
+```python
+def parsing_step(node):
+    # node.xml_node - XmlNode instance
+    pass
+```
+
+## launch
+
+`mainloop` method is called for root.
