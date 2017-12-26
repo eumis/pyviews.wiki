@@ -26,4 +26,43 @@ if __name__ == '__main__':
     run()
 ```
 
-## IoC
+## Dependency injection
+
+Dependency injection is represented by `pyviews.core.ioc` module.
+
+To register dependency use following methods:
+
+```python
+
+def register(key, initializer: callable, param=None)
+
+def register_value(key, value, param=None)
+
+def inject(*injections)
+```
+
+`register` gets function or constructor as initializer. It means initializer is called to get dependency instance.
+
+`register_value` registers instance.
+
+`inject` is function decorator.
+
+usage example
+
+```python
+# one_module.py
+from pyviews.core.ioc import register_value
+
+def some_dep():
+    pass
+
+register_value('some_dep', some_dep)
+
+# two_module.py
+
+from pyviews.core.ioc import inject
+
+inject('some_dep')
+def some_func(*args, some_dep=None):
+    pass
+```
