@@ -14,12 +14,54 @@ Here are dependencies keys that can be used to customize pyviews.
 
 ## Widget nodes
 
+- `Root` - wrapper under `tkinter.Tk` instance. Should be root element of application view.
+
+```xml
+<Root xmlns='pyviews.tk'>
+    <!--children-->
+</Root>
+```
+
 - `Container` - logic container for grouping other nodes.
 
 ```xml
 <Container xmlns='pyviews.tk'>
     <!--children-->
 </Container>
+```
+
+- `View` - same as `Container` but inner xml can be moved to separate file.
+
+```xml
+<!--app.xml-->
+<View xmlns='pyviews.tk'
+      name='some_view' />
+
+<!--some_view.xml-->
+<Container xmlns='pyviews.tk'>
+    <!--children-->
+</Container>
+```
+
+- `For` - parse inner xml for every item in passed collection.
+
+```xml
+<For xmlns='pyviews.tk'
+     xmlns:import="pyviews.core.modifiers.import_global"
+
+     import:Pack='pyviews.tk.geometry.PackGeometry'
+     items='{range(100)}'>
+    <Label geometry='{Pack()}' text='{str(index) + "_" + str(item)}'/>
+</For>
+```
+
+- `If` - parse inner xml if condition property is true
+
+```xml
+<If xmlns='pyviews.tk'
+    condition='{True}'>
+    <!--children-->
+</If>
 ```
 
 ## How to
