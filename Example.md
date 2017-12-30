@@ -108,7 +108,3 @@ Adding entries to app.xml and bind them to view model.
         </Button>
 </w:Root>
 ```
-
-## Guide
-
-Click [here](Views) to know more about views.
