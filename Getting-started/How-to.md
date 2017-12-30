@@ -1,10 +1,10 @@
 # Topics
 
-- [Create custom Widget or WidgetNode](#create-custom-widget-or-widgetNode)
+- [Custom Widget](#custom-widget)
+- [Custom WidgetNode](#custom-widgetnode)
+- [Custom Modifier](#custom-modifier)
 
-## Create custom Widget or WidgetNode
-
-### Custom Widget
+## Custom Widget
 
 It's the same way as creating custom widget in tkinter.
 Add new class, that inherits `tkinter.Widget` class and use it in view.
@@ -25,7 +25,7 @@ class CustomWidget(Widget):
 </w:Root>
 ```
 
-### Custom WidgetNode
+## Custom WidgetNode
 
 You may need to create WidgetNode to incapsulate some logic inside it.
 For instance see source code of `pyviews.tk.containers`.
@@ -53,4 +53,16 @@ def custom(inst, args: NodeArgs):
         return base_convert(inst, args)
 
 register_value('convert_to_node', custom)
+```
+
+## Custom Modifier
+
+Modifier is function like this:
+
+```python
+def custom_modifier(node, key, value):
+    # node.widget - tkinter widget(if node is WidgetNode)
+    # node.globals - globals
+    # key - xml attribute name
+    # value - attribute value, in case expression value is expression result
 ```
